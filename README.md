@@ -1,16 +1,25 @@
-## Hi there 👋
+# Jimmy Motsch
 
-<!--
-**Jim-Motsch/Jim-Motsch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science at Illinois State University** · Graduating May 2027
 
-Here are some ideas to get you started:
+I’m looking for new grad software engineering and forward deployed engineering roles in the Chicago area. I’m especially interested in backend systems and applied AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Two ways to search a school’s device inventory
+
+While supporting a school district’s IT team, I saw how a slow device lookup could interrupt a repair. I built one tool to look up a single device by tag and another to find groups of devices using plain English.
+
+### [AI Inventory Search](https://github.com/Jim-Motsch/ai-practice)
+
+> Which iPads did Lincoln Elementary buy from 2022 through 2024?
+
+Claude extracts the model, location and year range. Zod checks the structure of those filters, and my TypeScript code builds the PostgreSQL query with Prisma. In the sample inventory, this search returns one device, a 10th-generation iPad purchased in 2024.
+
+[Search logic](https://github.com/Jim-Motsch/ai-practice/blob/main/app/api/ai-search/route.ts) · [Sample inventory](https://github.com/Jim-Motsch/ai-practice/blob/main/prisma/seed.ts)
+
+### [Asset Lookup](https://github.com/Jim-Motsch/Plan_B)
+
+> I have the asset tag. Which device is this?
+
+I built a Next.js app that uses the asset tag as the PostgreSQL primary key. A technician can enter the tag and see the device model, purchase year and assigned name. I demonstrated the app to IT management as a faster alternative to the existing Google Apps Script workflow.
+
+[Next.js app](https://github.com/Jim-Motsch/Plan_B/tree/main/asset-lookup-next) · [Lookup API](https://github.com/Jim-Motsch/Plan_B/blob/main/asset-lookup-next/app/api/lookup/route.ts) · [Database schema](https://github.com/Jim-Motsch/Plan_B/blob/main/asset-lookup-next/prisma/schema.prisma)
